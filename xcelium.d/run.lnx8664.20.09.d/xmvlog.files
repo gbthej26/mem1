@@ -1,0 +1,21 @@
+//
+// File created by:  xrun
+// Do not modify this file
+//
+/home/vvtrainee43/Desktop/memorytraceip1/trace_write_fifo.sv
+/home/vvtrainee43/Desktop/memorytraceip1/sram_arbiter.sv
+/home/vvtrainee43/Desktop/memorytraceip1/write_pointer.sv
+/home/vvtrainee43/Desktop/memorytraceip1/read_pointer.sv
+/home/vvtrainee43/Desktop/memorytraceip1/trace_sram_wrapper.sv
+/home/vvtrainee43/Desktop/memorytraceip1/gpio_output.sv
+/home/vvtrainee43/Desktop/memorytraceip1/ts1n65lphsa1024x32m4f_210a_ff1p32v0c.v
+/home/vvtrainee43/Desktop/memorytraceip1/async_fifo.sv
+/home/vvtrainee43/Desktop/memorytraceip1/event_mux.sv
+/home/vvtrainee43/Desktop/memorytraceip1/event_compare.sv
+/home/vvtrainee43/Desktop/memorytraceip1/capture_controller.sv
+/home/vvtrainee43/Desktop/memorytraceip1/trace_top.sv
+/home/vvtrainee43/Desktop/memorytraceip1/trace_register.sv
+/home/vvtrainee43/Desktop/memorytraceip1/trace_cdc.sv
+/home/vvtrainee43/Desktop/memorytraceip1/trace_wrapper.sv
+/home/vvtrainee43/Desktop/memorytraceip1/trace_system_top.sv
+/home/vvtrainee43/Desktop/memorytraceip1/tb.sv

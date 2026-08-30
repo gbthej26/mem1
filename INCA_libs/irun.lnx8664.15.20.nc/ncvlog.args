@@ -1,0 +1,25 @@
+//
+// File created by:  irun
+// Do not modify this file
+//
+-XLMODE
+./INCA_libs/irun.lnx8664.15.20.nc
+-RUNMODE
+trace_write_fifo.sv
+sram_arbiter.sv
+write_pointer.sv
+read_pointer.sv
+trace_sram_wrapper.sv
+gpio_output.sv
+trace_buffer_top.sv
+tb_trace_buffer_top.sv
+ts1n65lphsa1024x32m4f_210a_ff1p32v0c.v
+-CDSLIB
+./INCA_libs/irun.lnx8664.15.20.nc/cdsrun.lib
+-HDLVAR
+./INCA_libs/irun.lnx8664.15.20.nc/hdlrun.var
+-MESSAGES
+-UPDATE
+-XLLIBSTORE
+./INCA_libs/irun.lnx8664.15.20.nc/xllibs
+-ALLOWUNBOUND

@@ -1,0 +1,9 @@
+1787941841 /home/vvtrainee43/Desktop/memorytrace/read_pointer.sv
+1787941826 /home/vvtrainee43/Desktop/memorytrace/write_pointer.sv
+1788028216 /home/vvtrainee43/Desktop/memorytrace/trace_write_fifo.sv
+1788028248 /home/vvtrainee43/Desktop/memorytrace/trace_buffer_top.sv
+1788028255 /home/vvtrainee43/Desktop/memorytrace/tb_trace_buffer_top.sv
+1788028233 /home/vvtrainee43/Desktop/memorytrace/trace_sram_wrapper.sv
+1788028249 /home/vvtrainee43/Desktop/memorytrace/gpio_output.sv
+1788028225 /home/vvtrainee43/Desktop/memorytrace/sram_arbiter.sv
+1787941806 /home/vvtrainee43/Desktop/memorytrace/ts1n65lphsa1024x32m4f_210a_ff1p32v0c.v

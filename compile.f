@@ -1,0 +1,17 @@
+trace_write_fifo.sv
+sram_arbiter.sv
+write_pointer.sv
+read_pointer.sv
+trace_sram_wrapper.sv
+gpio_output.sv
+ ts1n65lphsa1024x32m4f_210a_ff1p32v0c.v
+ async_fifo.sv
+ event_mux.sv
+ event_compare.sv
+ capture_controller.sv
+ trace_top.sv
+ trace_register.sv
+ trace_cdc.sv
+ trace_wrapper.sv
+ trace_system_top.sv
+tb.sv

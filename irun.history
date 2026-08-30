@@ -1,0 +1,3 @@
+s1(29Aug2026:00:00:17):  irun -access +rwc -f compile.f 
+s2(29Aug2026:00:01:04):  irun -access +rwc -f compile.f 
+s3(30Aug2026:00:00:56):  irun -access +rwc -f compile.f 

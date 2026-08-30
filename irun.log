@@ -1,0 +1,175 @@
+irun(64): 15.20-s051: (c) Copyright 1995-2018 Cadence Design Systems, Inc.
+TOOL:	irun(64)	15.20-s051: Started on Aug 30, 2026 at 00:00:56 IST
+irun
+	-access +rwc
+	-f compile.f
+		trace_write_fifo.sv
+		sram_arbiter.sv
+		write_pointer.sv
+		read_pointer.sv
+		trace_sram_wrapper.sv
+		gpio_output.sv
+		trace_buffer_top.sv
+		tb_trace_buffer_top.sv
+		ts1n65lphsa1024x32m4f_210a_ff1p32v0c.v
+DEFINE gpdk045		$ANALOG/45nm/gpdk045		
+|
+irun: *W,DLCPTH (/tools/cadence/FOUNDRY/cds.lib,15): cds.lib Permission denied '/tools/cadence/FOUNDRY/analog/45nm/gpdk045' (cds.lib command ignored).
+DEFINE rfLib_new	/home/install/FOUNDRY/rfLib_new
+|
+irun: *W,DLCPTH (/tools/cadence/FOUNDRY/cds.lib,19): cds.lib Invalid path '/home/install/FOUNDRY/rfLib_new' (cds.lib command ignored).
+DEFINE gpdk045		$ANALOG/45nm/gpdk045		
+|
+irun: *W,DLCPTH (/tools/cadence/FOUNDRY/cds.lib,15): cds.lib Permission denied '/tools/cadence/FOUNDRY/analog/45nm/gpdk045' (cds.lib command ignored).
+DEFINE rfLib_new	/home/install/FOUNDRY/rfLib_new
+|
+irun: *W,DLCPTH (/tools/cadence/FOUNDRY/cds.lib,19): cds.lib Invalid path '/home/install/FOUNDRY/rfLib_new' (cds.lib command ignored).
+DEFINE gpdk045		$ANALOG/45nm/gpdk045		
+|
+irun: *W,DLCPTH (/tools/cadence/FOUNDRY/cds.lib,15): cds.lib Permission denied '/tools/cadence/FOUNDRY/analog/45nm/gpdk045' (cds.lib command ignored).
+DEFINE rfLib_new	/home/install/FOUNDRY/rfLib_new
+|
+irun: *W,DLCPTH (/tools/cadence/FOUNDRY/cds.lib,19): cds.lib Invalid path '/home/install/FOUNDRY/rfLib_new' (cds.lib command ignored).
+DEFINE gpdk045		$ANALOG/45nm/gpdk045		
+|
+irun: *W,DLCPTH (/tools/cadence/FOUNDRY/cds.lib,15): cds.lib Permission denied '/tools/cadence/FOUNDRY/analog/45nm/gpdk045' (cds.lib command ignored).
+DEFINE rfLib_new	/home/install/FOUNDRY/rfLib_new
+|
+irun: *W,DLCPTH (/tools/cadence/FOUNDRY/cds.lib,19): cds.lib Invalid path '/home/install/FOUNDRY/rfLib_new' (cds.lib command ignored).
+DEFINE gpdk045		$ANALOG/45nm/gpdk045		
+|
+irun: *W,DLCPTH (/tools/cadence/FOUNDRY/cds.lib,15): cds.lib Permission denied '/tools/cadence/FOUNDRY/analog/45nm/gpdk045' (cds.lib command ignored).
+DEFINE rfLib_new	/home/install/FOUNDRY/rfLib_new
+|
+irun: *W,DLCPTH (/tools/cadence/FOUNDRY/cds.lib,19): cds.lib Invalid path '/home/install/FOUNDRY/rfLib_new' (cds.lib command ignored).
+DEFINE gpdk045		$ANALOG/45nm/gpdk045		
+|
+ncvlog: *W,DLCPTH (/tools/cadence/FOUNDRY/cds.lib,15): cds.lib Permission denied '/tools/cadence/FOUNDRY/analog/45nm/gpdk045' (cds.lib command ignored).
+DEFINE rfLib_new	/home/install/FOUNDRY/rfLib_new
+|
+ncvlog: *W,DLCPTH (/tools/cadence/FOUNDRY/cds.lib,19): cds.lib Invalid path '/home/install/FOUNDRY/rfLib_new' (cds.lib command ignored).
+file: trace_write_fifo.sv
+	module worklib.trace_write_fifo:sv
+		errors: 0, warnings: 0
+file: sram_arbiter.sv
+	module worklib.sram_arbiter:sv
+		errors: 0, warnings: 0
+file: write_pointer.sv
+	module worklib.write_pointer:sv
+		errors: 0, warnings: 0
+file: read_pointer.sv
+	module worklib.read_pointer:sv
+		errors: 0, warnings: 0
+file: trace_sram_wrapper.sv
+	module worklib.trace_sram_wrapper:sv
+		errors: 0, warnings: 0
+file: gpio_output.sv
+	module worklib.gpio_output:sv
+		errors: 0, warnings: 0
+file: trace_buffer_top.sv
+	module worklib.trace_buffer_top:sv
+		errors: 0, warnings: 0
+file: tb_trace_buffer_top.sv
+	module worklib.tb_trace_buffer_top:sv
+		errors: 0, warnings: 0
+file: ts1n65lphsa1024x32m4f_210a_ff1p32v0c.v
+	module worklib.TS1N65LPHSA1024X32M4F:v
+		errors: 0, warnings: 0
+	Total errors/warnings found outside modules and primitives:
+		errors: 0, warnings: 2
+DEFINE gpdk045		$ANALOG/45nm/gpdk045		
+|
+irun: *W,DLCPTH (/tools/cadence/FOUNDRY/cds.lib,15): cds.lib Permission denied '/tools/cadence/FOUNDRY/analog/45nm/gpdk045' (cds.lib command ignored).
+DEFINE rfLib_new	/home/install/FOUNDRY/rfLib_new
+|
+irun: *W,DLCPTH (/tools/cadence/FOUNDRY/cds.lib,19): cds.lib Invalid path '/home/install/FOUNDRY/rfLib_new' (cds.lib command ignored).
+DEFINE gpdk045		$ANALOG/45nm/gpdk045		
+|
+irun: *W,DLCPTH (/tools/cadence/FOUNDRY/cds.lib,15): cds.lib Permission denied '/tools/cadence/FOUNDRY/analog/45nm/gpdk045' (cds.lib command ignored).
+DEFINE rfLib_new	/home/install/FOUNDRY/rfLib_new
+|
+irun: *W,DLCPTH (/tools/cadence/FOUNDRY/cds.lib,19): cds.lib Invalid path '/home/install/FOUNDRY/rfLib_new' (cds.lib command ignored).
+DEFINE gpdk045		$ANALOG/45nm/gpdk045		
+|
+ncelab: *W,DLCPTH (/tools/cadence/FOUNDRY/cds.lib,15): cds.lib Permission denied '/tools/cadence/FOUNDRY/analog/45nm/gpdk045' (cds.lib command ignored).
+DEFINE rfLib_new	/home/install/FOUNDRY/rfLib_new
+|
+ncelab: *W,DLCPTH (/tools/cadence/FOUNDRY/cds.lib,19): cds.lib Invalid path '/home/install/FOUNDRY/rfLib_new' (cds.lib command ignored).
+		Caching library 'worklib' ....... Done
+	Elaborating the design hierarchy:
+        .DEPTH      (FIFO_DEPTH),
+             |
+ncelab: *W,CUVUKP (./trace_buffer_top.sv,131|13): The name 'DEPTH' is not declared in the instantiated module (defined at ./trace_write_fifo.sv,103).
+        .ADDR_WIDTH ($clog2(FIFO_DEPTH))
+                  |
+ncelab: *W,CUVUKP (./trace_buffer_top.sv,132|18): The name 'ADDR_WIDTH' is not declared in the instantiated module (defined at ./trace_write_fifo.sv,103).
+	Top level design units:
+		tb_trace_buffer_top
+        .DEPTH      (FIFO_DEPTH),
+             |
+ncelab: *W,CUVUKP (./trace_buffer_top.sv,131|13): The name 'DEPTH' is not declared in the instantiated module (defined at ./trace_write_fifo.sv,103).
+        .ADDR_WIDTH ($clog2(FIFO_DEPTH))
+                  |
+ncelab: *W,CUVUKP (./trace_buffer_top.sv,132|18): The name 'ADDR_WIDTH' is not declared in the instantiated module (defined at ./trace_write_fifo.sv,103).
+ncelab: *W,DSEMEL: This SystemVerilog design will be simulated as per IEEE 1800-2009 SystemVerilog simulation semantics. Use -disable_sem2009 option for turning off SV 2009 simulation semantics.
+        .BWEB    (bweb),
+                     |
+ncelab: *W,CUVMPW (./trace_sram_wrapper.sv,50|21): port sizes differ in port connection (4/32).
+        .AM      (1'b0),
+                  |
+ncelab: *W,CUVMPW (./trace_sram_wrapper.sv,63|18): port sizes differ in port connection (1/10).
+        .DM      (1'b0),
+                  |
+ncelab: *W,CUVMPW (./trace_sram_wrapper.sv,64|18): port sizes differ in port connection (1/32).
+        .BWEBM   (4'b0000),
+                  |
+ncelab: *W,CUVMPW (./trace_sram_wrapper.sv,67|18): port sizes differ in port connection (4/32).
+	Building instance overlay tables: .................... Done
+	Generating native compiled code:
+DEFINE gpdk045		$ANALOG/45nm/gpdk045		
+|
+ncvlog_cg: *W,DLCPTH (/tools/cadence/FOUNDRY/cds.lib,15): cds.lib Permission denied '/tools/cadence/FOUNDRY/analog/45nm/gpdk045' (cds.lib command ignored).
+DEFINE rfLib_new	/home/install/FOUNDRY/rfLib_new
+|
+ncvlog_cg: *W,DLCPTH (/tools/cadence/FOUNDRY/cds.lib,19): cds.lib Invalid path '/home/install/FOUNDRY/rfLib_new' (cds.lib command ignored).
+		worklib.TS1N65LPHSA1024X32M4F:v <0x1ad6e4fa>
+			streams: 111, words: 65440
+		worklib.gpio_output:sv <0x49532743>
+			streams:   6, words:  2434
+		worklib.read_pointer:sv <0x53607b2e>
+			streams:   2, words:   638
+		worklib.sram_arbiter:sv <0x04e0f5d0>
+			streams:   1, words:  1484
+		worklib.tb_trace_buffer_top:sv <0x42fe9d54>
+			streams:  12, words: 17129
+		worklib.trace_buffer_top:sv <0x35f1954a>
+			streams:  41, words: 12675
+		worklib.trace_sram_wrapper:sv <0x1e7b469b>
+			streams:  11, words:  3199
+		worklib.trace_write_fifo:sv <0x0d8f2ec6>
+			streams:  10, words:  3923
+		worklib.write_pointer:sv <0x44373340>
+			streams:   2, words:   638
+	Building instance specific data structures.
+	Loading native compiled code:     .................... Done
+	Design hierarchy summary:
+		               Instances  Unique
+		Modules:               9       9
+		Primitives:          192       2
+		Timing outputs:       32      32
+		Registers:           149     149
+		Scalar wires:        115       -
+		Expanded wires:      185       9
+		Vectored wires:       27       -
+		Always blocks:        81      81
+		Initial blocks:        4       4
+		Cont. assignments:    12      19
+		Pseudo assignments:   77      77
+		Timing checks:       615       2
+	Writing initial simulation snapshot: worklib.tb_trace_buffer_top:sv
+DEFINE gpdk045		$ANALOG/45nm/gpdk045		
+|
+ncsim: *W,DLCPTH (/tools/cadence/FOUNDRY/cds.lib,15): cds.lib Permission denied '/tools/cadence/FOUNDRY/analog/45nm/gpdk045' (cds.lib command ignored).
+DEFINE rfLib_new	/home/install/FOUNDRY/rfLib_new
+|
+ncsim: *W,DLCPTH (/tools/cadence/FOUNDRY/cds.lib,19): cds.lib Invalid path '/home/install/FOUNDRY/rfLib_new' (cds.lib command ignored).
